@@ -1,7 +1,6 @@
 const logger = require('../utils/logger');
 const Post = require('../models/post');
 const { validateCreatePost } = require('../utils/validate');
-const { clientEncryption } = require('../../../user-services/src/models/refresh_token');
 const { publishEvent } = require('../utils/rabbitmq');
 
 async function invalidateCache(req, input){
