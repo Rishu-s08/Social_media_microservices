@@ -1,3 +1,25 @@
-*.log
+# Dependencies
+node_modules/
+
+# Environment variables
 .env
-node_modules
+
+# Logs
+*.log
+logs/
+
+# OS files
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Docker
+docker-compose.override.yml
